@@ -10824,3 +10824,18 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+
+.rows {
+    display: grid;
+    gap: 10px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+ 
+.row {
+    padding: 15px;
+    background-color: #e6efff;
+    border: 1px solid #0059ff;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
